@@ -1,0 +1,3 @@
+#  deals-core-app
+## Index### External modules* ["application"](modules/_application_.html)* ["bootstrap"](modules/_bootstrap_.html)* ["src/app/app.module"](modules/_src_app_app_module_.html)* ["src/app/home/home.controler"](modules/_src_app_home_home_controler_.html)* ["src/app/home/home.controller.get"](modules/_src_app_home_home_controller_get_.html)* ["src/app/home/home.module"](modules/_src_app_home_home_module_.html)* ["src/common/assets/assetController"](modules/_src_common_assets_assetcontroller_.html)* ["src/common/assets/assets"](modules/_src_common_assets_assets_.html)* ["src/common/http/http.module"](modules/_src_common_http_http_module_.html)
+Generated using [TypeDoc](http://typedoc.io)
