@@ -30,7 +30,7 @@ npm run serve
 This will bootstrap the project on localhost:9000/ according bootstrap.js file
 Additionally you can run:
 ```
-npm run start
+npm run starta
 ```
 This will triger the build process and will start the application after that.
 # Organization
